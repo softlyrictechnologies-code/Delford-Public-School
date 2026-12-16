@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Noto Sans Tamil", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Poppins", "Noto Sans Tamil", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* DELFORD Pattukkottai Regional Brand Palette */
+  --color-dps-navy: #174B78;
+  --color-dps-navy-dark: #10375A;
+  --color-dps-navy-deep: #0D2C49;
+  --color-dps-green: #2E8B57;
+  --color-dps-green-dark: #226B42;
+  --color-dps-orange: #E07A28;
+  --color-dps-orange-soft: #FFF3E8;
+  --color-dps-gold: #E8B64A;
+  --color-dps-gold-dark: #C8962C;
+  --color-dps-terracotta: #B96B45;
+  --color-dps-terracotta-soft: #FDF2EC;
+  --color-dps-cream: #FFF9EF;
+  --color-dps-cream-deep: #F8ECD8;
+  --color-dps-soft-green: #EDF5EA;
+  --color-dps-light-blue: #EAF3F8;
+  --color-dps-body: #4B5563;
+  --color-dps-muted: #6B7280;
+  --color-dps-ink: #12263A;
+}
+
+:root {
+  --dps-navy: #174B78;
+  --dps-navy-dark: #10375A;
+  --dps-green: #2E8B57;
+  --dps-gold: #E8B64A;
+  --dps-terracotta: #B96B45;
+  --dps-ivory: #FFF9EF;
+  --dps-white: #FFFFFF;
+  --dps-body: #4B5563;
+  --dps-ink: #12263A;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: var(--dps-body);
+    background-color: var(--dps-white);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--dps-navy);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
